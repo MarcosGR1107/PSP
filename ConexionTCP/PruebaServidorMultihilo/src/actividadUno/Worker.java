@@ -60,4 +60,13 @@ public class Worker extends Thread {
         }
     }
 
+    private String calcular(String operacion){
+        // \\s es una REGEX de espacio en blanco
+        String[] partes = operacion.trim().split("\\s+");
+        if(partes.length != 3){
+            System.out.println("");
+        }
+        
+        return "";
+    }
 }
